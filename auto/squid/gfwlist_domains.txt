@@ -508,6 +508,7 @@
 .business.page
 .businessinsider.com
 .businesstoday.com.tw
+.buygpt.pro
 .buzzorange.com
 .buzzsprout.com
 .bvpn.com
@@ -735,6 +736,7 @@
 .codeskulptor.org
 .cofacts.tw
 .coffeemanga.to
+.cohere.com
 .coinbase.com
 .coinbene.com
 .coinex.com
